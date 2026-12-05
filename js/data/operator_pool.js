@@ -423,7 +423,7 @@ DEF: {
 
     doc: {
       icon: 'image/icon_operator/difender/DEF6_doc.png',
-      ability: {img: 'image/icon_ability/defender/doc_stim_pistol.png', abilityName:'stimPistol'},
+      ability: {img: 'image/icon_ability/defender/doc2_E-HEAL_monitor.png', abilityName:'E-HealMonitor'},
       gadget1: bulletProofCamera,
       gadget2: barbedWire
     },
